@@ -1,5 +1,54 @@
 [GroMEt specification](https://ml4ai.github.io/automates-v2/gromet_v0.0.1.html)
 
+## Concepts in EASEL and Gromet
+
+### Constants
+* UID
+* Name
+* Metadata
+* Type
+* Value
+
+### State Variables
+* UID
+* Name
+* Metadata
+* Type
+* Initial condition
+  * Value
+
+### Event
+* UID
+* Name
+* Metadata
+* Predicate
+  * Boolean expression of state variables and constants
+* Rate
+  * Expression of state variables and constants
+* Effect
+  * Assignment expression for state variables of state variables and constants
+
+### Measure
+* UID
+* Name
+* Metadata
+* State variable
+* Time domain
+
+### Fold
+* UID
+* Name
+* Metadata
+* Measures
+* Expression of measures and constants
+
+### Result
+* UID
+* Name
+* Metadata
+* Measure
+* Value
+
 ## EASEL SIR Model
 ```
 model SIR:
