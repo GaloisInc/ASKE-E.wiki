@@ -7,7 +7,7 @@
 * Name
 * Metadata
 * Type
-* Value
+* Literals
 
 ### State Variables
 * UID
