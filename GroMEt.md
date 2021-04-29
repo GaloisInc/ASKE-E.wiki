@@ -36,3 +36,33 @@ model SIR:
       I -= 1
       R += 1
 ```
+
+## GroMEt Fragments
+
+```
+"variable": {
+  "uid": "sir_s",
+  "name": "s",
+  "object_ref": "",
+  "metadata": ["susceptible"],
+}
+
+"variable": {
+  "uid": "sir_i",
+  "name": "i",
+  "object_ref": "",
+  "metadata": ["infected"],
+}
+```
+
+```
+"box": {
+  "uid": "sir_infect",
+  "name": "infect",
+  "type": "box",
+  "box_type:": "function",
+  "wiring": "",
+  "metadata": "",
+  "function_type": "assign"
+}
+```
