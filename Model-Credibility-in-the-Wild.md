@@ -9,8 +9,16 @@ Understanding Ensemble models and COVID-19
     - I assume they also averaged the median predicted death
   - Variable number of models per location, meaning that a prediction for a particular location may only have 2 models
   - Variable number of models in the course of the paper (6-20 depending on when)
-  - They didn't consider the number of individual models in their evaluation (other than mean absolute error, which is divided by the number of models)
-  - No breakdown of the individual models
+  - No evaluation at the level of the individual models
+    - They didn't consider the number of individual models in their evaluation (other than mean absolute error, which is divided by the number of models)
     - For example, what if the ensemble accuracy came from a single model (only one of its components)? What if some of the individual models were only good at predicting a particular location?
+  - Each model used whatever approach or dataset they deemed appropriate
+    - I would think that this would lead to different model strengths
+  - The acceptance criteria for model in their ensemble is very basic (must include 1-4 week predictions and deaths can't be negative):
+    - a forecast had to include all four week-ahead horizons,
+    - the one week ahead forecast for cumulative deaths should not assign probability more than 0.1 to a reduction in cumulative deaths relative to already reported deaths, and 
+    - at each quantile level, predictions should be non-decreasing over the four prediction horizons
+
+
 
 * [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
