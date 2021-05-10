@@ -4,7 +4,7 @@ Understanding Ensemble models and COVID-19
   * https://www.cdc.gov/coronavirus/2019-ncov/covid-data/forecasting-us-previous.html
 * [Ensemble Forecasts of Coronavirus Disease 2019](https://www.medrxiv.org/content/10.1101/2020.08.19.20177493v1)
   - For a location (at the level of state or all of the USA) and 4 prediction horizons (1, 2, 3, 4 week predictions):
-    - Each team/model submitted a median predicted death and 11 prediction intervals ranging from 10% to 98% weekly
+    - Each team/model submitted a median predicted cumulative death and 11 prediction intervals ranging from 10% to 98% weekly
   - Ensemble achieved by averaging the prediction interval end points for each prediction level and location
     - I assume they also averaged the median predicted death
   - Variable number of models per location, meaning that a prediction for a particular location may only have 2 models
@@ -18,7 +18,7 @@ Understanding Ensemble models and COVID-19
     - a forecast had to include all four week-ahead horizons,
     - the one week ahead forecast for cumulative deaths should not assign probability more than 0.1 to a reduction in cumulative deaths relative to already reported deaths, and 
     - at each quantile level, predictions should be non-decreasing over the four prediction horizons
-
-
+  - Note on maximum number of new deaths reported per week
+    - I think what they mean is max(number of deaths reported per week up through the week ending July 25)
 
 * [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
