@@ -21,10 +21,9 @@ Understanding Ensemble models and COVID-19
   - Note on maximum number of new deaths reported per week
     - I think what they mean is max(number of deaths reported per week up through the week ending July 25)
 
-- [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
-
-- [Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the US](https://www.medrxiv.org/content/10.1101/2021.02.03.21250974v1.full-text#F2)
-    - The 2nd ensemble model paper
-
-- [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)  
-    - One of the top 5 individual models in the paper
+* [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
+* [Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the US](https://www.medrxiv.org/content/10.1101/2021.02.03.21250974v1.full-text#F2)
+  - The 2nd ensemble model paper
+* [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
+  - One of the top 5 individual models in the paper
+* [Paper on the interval metric used in the ensemble paper](https://arxiv.org/pdf/2005.12881.pdf)
