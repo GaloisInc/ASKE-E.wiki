@@ -22,3 +22,6 @@ Understanding Ensemble models and COVID-19
     - I think what they mean is max(number of deaths reported per week up through the week ending July 25)
 
 * [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
+
+- [UMass-MechBayes model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)  
+    - One of the top 5 individual models in the paper
