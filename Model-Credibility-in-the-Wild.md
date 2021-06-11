@@ -47,3 +47,4 @@ Given a set of models and different predictions (e.g. hospitalization and mortal
 
 ### Data from the 2nd paper:
 * [Individual model predictions (input to the skill metric and the ensemble model)](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed)
+* [Ground truth data](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-truth)
