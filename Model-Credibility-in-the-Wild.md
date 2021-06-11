@@ -42,3 +42,5 @@ Given a set of models and different predictions (e.g. hospitalization and mortal
     - IS_\alpha(F,y) = (u-l) + \frac{2}{\alpha}(l-y)\mathbbm{1}(y<l) + \frac{2}{\alpha}(y-u)\mathbbm{1}(y>u)
     - WIS_{\alpha_{0:K}}(F,y) = \frac{1}{K+\frac{1}{2}}(w_0 \cdot |y-m| + \sum^{K}_{k=1} w_k \cdot IS_{\alpha_k}(F,y))
       - \alpha = in the paper are 0.02, 0.05, 0.1, 0.2, …, 0.9
+* IS and WIS are Interval Scores and Weighted Interval Scores respectively
+  - WIS can be computed to summarize accuracy across the entire predictive distribution, a particular linear combination of K scores. The weighted interval score (WIS) is a proper score that combines a set of interval scores for probabilistic forecasts that provide quantiles of the predictive forecast distribution
