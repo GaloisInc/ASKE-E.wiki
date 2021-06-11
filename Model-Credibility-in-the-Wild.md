@@ -44,3 +44,6 @@ Given a set of models and different predictions (e.g. hospitalization and mortal
       - \alpha = in the paper are 0.02, 0.05, 0.1, 0.2, …, 0.9
 * IS and WIS are Interval Scores and Weighted Interval Scores respectively
   - WIS can be computed to summarize accuracy across the entire predictive distribution, a particular linear combination of K scores. The weighted interval score (WIS) is a proper score that combines a set of interval scores for probabilistic forecasts that provide quantiles of the predictive forecast distribution
+
+* Data from the 2nd paper:
+  - [Individual model predictions (input to the skill metric and the ensemble model)](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed)
