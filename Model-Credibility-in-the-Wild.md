@@ -27,3 +27,18 @@ Understanding Ensemble models and COVID-19
 * [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
   - One of the top 5 individual models in the paper
 * [Paper on the interval metric used in the ensemble paper](https://arxiv.org/pdf/2005.12881.pdf)
+
+### Metrics for measuring model skill
+Given a set of models and different predictions (e.g. hospitalization and mortality rates), how can we measure and compare different models?
+* Method to rank models in order of best (1) to worst (0) for a given skill/observation/prediction:
+  - sr_{m,i} = 1 - \frac{r_{m,i}}{n_i -1}
+  - m = model
+  - i = observation (# of deaths, # of hospitalizations)
+  - n_i = the number of models that forecasted that observation
+  - r_{m,i} = the rank of model m out of all models (n_i)
+    - The model with the best (i.e., lowest) WIS received a rank of 1 and the worst received a rank of n_i (last). The standardized rank then rescaled the ranks to between 0 and 1, where 0 corresponded to the worst rank and 1 to the best
+    - Best model has r_{m,i} = 1, which leads to sr_{m,i} = 1 - 0 = 1
+    - Worst model has r_{m,i} = n_i, which leads to sr_{m,i} = 1 - 1 = 0
+    - IS_\alpha(F,y) = (u-l) + \frac{2}{\alpha}(l-y)\mathbbm{1}(y<l) + \frac{2}{\alpha}(y-u)\mathbbm{1}(y>u)
+    - WIS_{\alpha_{0:K}}(F,y) = \frac{1}{K+\frac{1}{2}}(w_0 \cdot |y-m| + \sum^{K}_{k=1} w_k \cdot IS_{\alpha_k}(F,y))
+      - \alpha = in the paper are 0.02, 0.05, 0.1, 0.2, …, 0.9
