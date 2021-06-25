@@ -15,9 +15,9 @@ Understanding Ensemble models and COVID-19
   - Each model used whatever approach or dataset they deemed appropriate
     - I would think that this would lead to different model strengths
   - The acceptance criteria for model in their ensemble is very basic (must include 1-4 week predictions and deaths can't be negative):
-    - a forecast had to include all four week-ahead horizons,
-    - the one week ahead forecast for cumulative deaths should not assign probability more than 0.1 to a reduction in cumulative deaths relative to already reported deaths, and 
-    - at each quantile level, predictions should be non-decreasing over the four prediction horizons
+    - A forecast had to include all four week-ahead horizons,
+    - The one week ahead forecast for cumulative deaths should not assign probability more than 0.1 to a reduction in cumulative deaths relative to already reported deaths, and 
+    - At each quantile level, predictions should be non-decreasing over the four prediction horizons
   - Note on maximum number of new deaths reported per week
     - I think what they mean is max(number of deaths reported per week up through the week ending July 25)
 
@@ -40,5 +40,5 @@ Given a set of models and different predictions (e.g. hospitalization and mortal
 * [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
   - One of the top 5 individual models in the paper
 * [Repository](https://github.com/dsheldon/covid)
-* [Model Implementation](https://github.com/dsheldon/covid/blob/master/covid/compartment.py)
-* [Model Description](https://github.com/dsheldon/covid/blob/master/docs/Bayesian%20SEIRD%20Model.pdf)
+* [Model implementation](https://github.com/dsheldon/covid/blob/master/covid/compartment.py)
+* [Model description](https://github.com/dsheldon/covid/blob/master/docs/Bayesian%20SEIRD%20Model.pdf)
