@@ -39,6 +39,6 @@ Given a set of models and different predictions (e.g. hospitalization and mortal
 ### MechBayes model
 * [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
   - One of the top 5 individual models in the paper
-* [repository](https://github.com/dsheldon/covid)
-* [model Implementation](https://github.com/dsheldon/covid/blob/master/covid/compartment.py)
-* [model Description](https://github.com/dsheldon/covid/blob/master/docs/Bayesian%20SEIRD%20Model.pdf)
+* [Repository](https://github.com/dsheldon/covid)
+* [Model Implementation](https://github.com/dsheldon/covid/blob/master/covid/compartment.py)
+* [Model Description](https://github.com/dsheldon/covid/blob/master/docs/Bayesian%20SEIRD%20Model.pdf)
