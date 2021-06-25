@@ -24,28 +24,21 @@ Understanding Ensemble models and COVID-19
 * [COVID-19 Forecast Hub - Ensemble Model](https://covid19forecasthub.org/doc/ensemble/)
 * [Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the US](https://www.medrxiv.org/content/10.1101/2021.02.03.21250974v1.full-text#F2)
   - The 2nd ensemble model paper
-* [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
-  - One of the top 5 individual models in the paper
 * [Paper on the interval metric used in the ensemble paper](https://arxiv.org/pdf/2005.12881.pdf)
 
 ### Metrics for measuring model skill
 Given a set of models and different predictions (e.g. hospitalization and mortality rates), how can we measure and compare different models?
-* Method to rank models in order of best (1) to worst (0) for a given skill/observation/prediction:
-  - sr_{m,i} = 1 - \frac{r_{m,i}}{n_i -1}
-  - m = model
-  - i = observation (# of deaths, # of hospitalizations)
-  - n_i = the number of models that forecasted that observation
-  - r_{m,i} = the rank of model m out of all models (n_i)
-    - The model with the best (i.e., lowest) WIS received a rank of 1 and the worst received a rank of n_i (last). The standardized rank then rescaled the ranks to between 0 and 1, where 0 corresponded to the worst rank and 1 to the best
-    - Best model has r_{m,i} = 1, which leads to sr_{m,i} = 1 - 0 = 1
-    - Worst model has r_{m,i} = n_i, which leads to sr_{m,i} = 1 - 1 = 0
-    - IS_\alpha(F,y) = (u-l) + \frac{2}{\alpha}(l-y)\mathbbm{1}(y<l) + \frac{2}{\alpha}(y-u)\mathbbm{1}(y>u)
-    - WIS_{\alpha_{0:K}}(F,y) = \frac{1}{K+\frac{1}{2}}(w_0 \cdot |y-m| + \sum^{K}_{k=1} w_k \cdot IS_{\alpha_k}(F,y))
-      - \alpha = in the paper are 0.02, 0.05, 0.1, 0.2, …, 0.9
 * IS and WIS are Interval Scores and Weighted Interval Scores respectively
   - WIS can be computed to summarize accuracy across the entire predictive distribution, a particular linear combination of K scores. The weighted interval score (WIS) is a proper score that combines a set of interval scores for probabilistic forecasts that provide quantiles of the predictive forecast distribution
-* [IS, WIS, SR explanation slide](https://docs.google.com/presentation/d/1NTLL69UzLTfp0ADhTn0pkvDejhE0xu9bzzlS9mmzMbU/edit#slide=id.p)
+* [Metric explanation slide and python implementation](https://github.com/GaloisInc/ASKE-E/tree/main/docs/metrics)
 
 ### Data from the 2nd paper:
 * [Individual model predictions (input to the skill metric and the ensemble model)](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed)
 * [Ground truth data](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-truth)
+
+### MechBayes model
+* [UMass-MechBayes model paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781348/)
+  - One of the top 5 individual models in the paper
+* [repository](https://github.com/dsheldon/covid)
+* [model Implementation](https://github.com/dsheldon/covid/blob/master/covid/compartment.py)
+* [model Description](https://github.com/dsheldon/covid/blob/master/docs/Bayesian%20SEIRD%20Model.pdf)
